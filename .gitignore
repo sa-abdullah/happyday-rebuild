@@ -1,3 +1,4 @@
 .env
 CLAUDE.md 
 REBUILD.md
+docker-compose.yml
