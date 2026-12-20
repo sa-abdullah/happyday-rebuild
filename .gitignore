@@ -1,4 +1,4 @@
 .env
 CLAUDE.md 
 REBUILD.md
-docker-compose.yml
+__pycache__

@@ -1,7 +1,8 @@
 from fastapi import FastAPI
+from app.core.config import settings
 
 app = FastAPI()
 
 @app.get("/")
-async def root(): 
-    return {"message": "Hello World"}
+def root():
+    return {"message": "Hello world"}
