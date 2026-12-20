@@ -7,9 +7,10 @@ class Settings(BaseSettings):
         extra="ignore"
     )
     
-    app_name: str = "Happyday Rebuild"
+    PROJECT_NAME: str = "Happyday Rebuild"
     JWT_SECRET_KEY: str 
     JWT_ALGORITHM: str = "SHA256"
+    DATABASE_URL: str 
 
 
     
